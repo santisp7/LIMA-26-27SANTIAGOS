@@ -39,6 +39,7 @@ body {
 }
 
 .menu li {
+    position: relative;
     margin-bottom: 8px;
     border-radius: 7px;
 
@@ -52,5 +53,17 @@ body {
 
     color: #dce5f1;
     text-decoration: none;
+}
+.menu li.activo {
+    background: #2563eb;
+}
+.menu li.activo:hover {
+    background: #2563eb;
+    left: 0;
+}
+.menu li:hover {
+margin-left: 15px;
+position: relative;
+background-color: blue;
 }
 

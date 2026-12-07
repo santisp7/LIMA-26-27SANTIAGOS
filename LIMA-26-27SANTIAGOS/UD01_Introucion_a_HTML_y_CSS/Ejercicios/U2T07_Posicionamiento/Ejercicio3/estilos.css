@@ -38,6 +38,7 @@ main {
     max-width: 850px;
     margin: 40px auto;
     padding: 0 25px;
+    
 }
 
 section {
@@ -60,6 +61,30 @@ section p {
 }
 
 /* PIE DE PÁGINA */
+.navegacion-flotante {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+
+.arriba,
+.abajo {
+    display: block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    
+    border-radius: 50%;
+    background-color: blue;
+    color: white;
+}
+.arriba {
+    margin-bottom: 8px;
+}
+
+
+
 
 footer {
     padding: 35px;
@@ -67,6 +92,7 @@ footer {
 
     color: white;
     background: #243247;
+    
 }
 
 footer a {

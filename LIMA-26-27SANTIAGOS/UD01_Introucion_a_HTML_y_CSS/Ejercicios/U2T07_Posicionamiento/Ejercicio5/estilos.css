@@ -31,8 +31,9 @@ main {
 }
 
 table {
-    width: 100%;
-    border-collapse: collapse;
+   width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
     background: white;
     box-shadow: 0 3px 12px #0002;
 }
@@ -46,6 +47,9 @@ th, td {
 th {
     background: #244e75;
     color: white;
+
+    position: sticky;
+    top: 0;
 }
 
 tbody tr:nth-child(even) {
