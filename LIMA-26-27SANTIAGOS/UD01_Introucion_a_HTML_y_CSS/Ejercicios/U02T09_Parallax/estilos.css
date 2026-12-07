@@ -1,4 +1,4 @@
-*{
+* {
     box-sizing: border-box;
 }
 
@@ -11,26 +11,25 @@ section {
     height: 100vh;
 }
 
-
-
 .parallax {
-    background-image: url(https://picsum.photos/1920/768);
     background-size: cover;
     background-attachment: fixed;
     background-repeat: no-repeat;
+    background-position: center;
+}
+
+.fondo1 {
+    background-image: url("https://picsum.photos/1920/760");
+}
+
+.fondo2 {
+    background-image: url("https://picsum.photos/1920/761");
+}
+
+.fondo3 {
+    background-image: url("https://picsum.photos/1920/762");
 }
 
 .corte {
-    background: linear-gradient(135deg,  red 0% ,  blue 100%);
-}
-
-.fondo1{
-    background-image: url(https://picsum.photos/1920/760);
-}
-
-.fondo2{
-    background-image: url(https://picsum.photos/1920/761);
-}
-.fondo3{
-    background-image: url(https://picsum.photos/1920/762);
+    background: linear-gradient(135deg, red 0%, blue 100%);
 }
