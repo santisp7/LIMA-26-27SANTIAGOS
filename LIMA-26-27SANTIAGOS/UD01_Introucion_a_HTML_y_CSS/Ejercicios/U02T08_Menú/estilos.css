@@ -1,49 +1,67 @@
-nav{
-    width: 200px;
-    background-color: pink;
-    height: 100vh;
-    width: 120px;
-    display: flex;
-    flex-direction: column-reverse;
+* {
+    box-sizing: border-box;
 }
 
-ul{
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+nav {
+    width: 140px;
+    background-color: gray;
+    display: inline-block;
+}
+
+ul {
     list-style-type: none;
-    padding-left: 0;
+    margin: 0;
+    padding: 0;
     display: flex;
     flex-direction: column;
-
+    width: 100%;
 }
 
-li{
+li {
     border: 1px solid black;
     border-radius: 0.25rem;
-}
-
-a{
-    display: block;
-    padding: 0.25rem;
-    text-decoration: none;
-}
-
-a:hover{
-    background-color: lime;
-}
-
-
-ul > li{
     position: relative;
 }
 
-ul > li > ul{
+a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.5rem;
+    text-decoration: none;
+    color: black;
+    white-space: nowrap;
+}
+
+li:has(> ul) > a::after {
+    content: "▸";
+    font-size: 0.8em;
+}
+
+a:hover {
+    background-color: lime;
+}
+
+ul > li > ul {
     background-color: aqua;
     position: absolute;
-    top:0;
+    top: 0;
     left: 100%;
     width: max-content;
     display: none;
+    z-index: 10;
 }
 
-ul > li:hover > ul{
+ul > li > ul > li > ul {
+    background-color: skyblue;
+}
+
+ul > li:hover > ul {
     display: block;
 }
