@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+  max-width: 750px; 
+  border: 1px solid #e0e0e0;
+  background-color: #fafafa;
+}
+
+.caja {
+  
+  flex: 1 0 100px;
+  height: 85px;
+  
+  
+  background-color: #d3d3d3;
+  border: 1px solid #777777;
+  border-radius: 10px;
+  
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+  color: #222222;
+}
