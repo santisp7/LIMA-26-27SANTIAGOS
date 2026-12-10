@@ -1,0 +1,43 @@
+a {
+    text-decoration: none;
+    color: white;
+}
+li{
+    display: inline-block;
+    background-color: rgb(14, 135, 190);
+    color: brown;
+    padding: 0.25rem  0.5rem;
+    border: 2px solid black;
+}
+ul{
+    background-color: grey;
+    display: flex;
+    padding: 0;
+}
+
+#nav1 ul {
+    justify-content: flex-start;
+}
+
+#nav2 ul{
+    justify-content: flex-end;
+}
+
+#nav3 a {
+    display: block;
+    text-align: center;
+}
+
+#nav3 li{
+    flex: 1;
+}
+#nav3 ul {
+    justify-content:center;
+}
+
+#nav4 ul {
+    justify-content:space-between;
+}
+#nav5 ul {
+    justify-content:space-around;
+}
