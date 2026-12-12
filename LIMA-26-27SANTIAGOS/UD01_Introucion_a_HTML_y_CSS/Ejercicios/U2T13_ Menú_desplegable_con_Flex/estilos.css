@@ -1,0 +1,40 @@
+#nav1{
+    display: block;
+    
+}
+#nav1 > ul{
+    list-style: none;    
+    display: flex;
+    background-color: black;
+    font-style: normal;
+    
+    justify-content: flex-end;
+}
+
+li {
+    flex: 0.08;
+    padding: 20px;
+    position: relative;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.Inicio {
+    background-color: green;
+    padding: all;
+}
+
+ul ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    background-color: black;
+    padding: 0;
+}
+
+li:hover > ul {
+    display: block;
+}
