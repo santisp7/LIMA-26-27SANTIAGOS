@@ -1,3 +1,63 @@
 body {
-    background-image:url(Img/fondo.jpg);
+  margin: 0;
+  background-image: url("Img/fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100%;
+  background-color: rgba(50, 50, 50, 0.7);
+}
+
+main {
+  margin-left: 240px;
+  margin-right: 150px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 25px;
+  background-color: rgba(255, 255, 255, 0.75);
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  font-style: normal;
+}
+
+h1 {
+  color: red;
+}
+
+dt {
+  color: green;
+  font-size: larger;
+}
+
+li {
+  position: relative;
+  color: white;
+}
+
+.sub {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: rgba(50, 50, 50, 0.9);
+  padding: 10px;
+  min-width: 150px;
+}
+
+li:hover > .sub {
+  display: block;
 }
