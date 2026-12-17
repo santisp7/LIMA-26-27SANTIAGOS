@@ -26,11 +26,10 @@ ul{
 #nav3 a {
     display: block;
     text-align: center;
-}
-
-#nav3 li{
     flex: 1;
 }
+
+
 #nav3 ul {
     justify-content:center;
 }
